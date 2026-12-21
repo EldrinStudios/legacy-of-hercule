@@ -5,7 +5,7 @@
 A free fan ROM hack of *Dragon Ball Z: The Legacy of Goku II* (Game Boy Advance, USA). It adds a second player,
 makes Hercule playable, and adds new chapters, bosses and side modes.
 
-**[Download v1.0](../../releases/latest)** · [Install](#install-about-2-minutes) · [1 player](#1-player) · [2 players](#2-players-on-one-windows-pc) · [Online](#2-players-online) · [Controls](#controls)
+**[Download v1.0](../../releases/latest)** · [Install](#install-about-2-minutes) · [1 player](#1-player) · [2 players on Windows](#2-players-on-one-windows-pc) · [2 players on a Mac](#2-players-on-one-mac) · [Online](#2-players-online) · [Controls](#controls)
 
 **Download**: get `legacy-of-hercule-v1.0.zip` from the latest release. The zip holds
 the patch, the manual and player 2's helper files. It does not include the game: you need your own copy of the
@@ -61,13 +61,30 @@ You need [mGBA](https://mgba.io) 0.10 or newer and [Python 3](https://www.python
 
 Player 1 plays with mGBA's own keys, or the controller picked in mGBA under **Settings > Controllers**.
 
-**On a Mac:** the zip has a Mac helper too (`Player2-Mac.command`). It's new and hasn't been played through yet. The manual has the steps.
+## 2 players on one Mac
+
+Player 1 uses the keyboard and player 2 uses a controller (Xbox, PlayStation or Switch Pro, by USB or Bluetooth).
+
+1. Install [mGBA](https://mgba.io) 0.10 or newer. If macOS blocks it, allow it under **System Settings > Privacy & Security**.
+2. Open **Terminal** and run `python3 --version`. If your Mac offers to install the developer tools, say yes and wait for it to finish.
+3. Open the patched game in mGBA. In mGBA's **Settings > Controllers**, make sure no gamepad is chosen, or the controller will move player 1 too.
+4. In mGBA, open **Tools > Scripting...**, then **File > Load script**, and pick `p2_input.lua` from the zip's `two-player` folder.
+5. In Terminal, type `bash` and a space, drag `Player2-Mac.command` from the `two-player` folder onto the Terminal window, and press **Return**. The first time, it installs pygame, which reads the controller. Leave the window open while you play.
+6. Press a button on player 2's controller. Terminal should say `player 2's controller:` and its name.
+7. In the game, answer **"How many players?"** with **B** for 2 Players.
+
+If pygame won't install, use the Mac's own Python. Type `cd` and a space, drag the `two-player` folder onto Terminal and press Return, then run these one at a time:
+
+- `/usr/bin/python3 -m pip install --user pygame`
+- `/usr/bin/python3 p2_pad.py`
+
+2 players on a Mac is new and hasn't been played through yet. If something doesn't work, please tell us.
 
 ## 2 players online
 
 The game runs on one computer, and your friend joins through [Parsec](https://parsec.app) (free).
 
-1. The host sets up 2 players as above.
+1. The host sets up 2 players as above. This was tested with a Windows host.
 2. The friend connects to the host in Parsec, and the host allows their gamepad.
 3. The friend presses a button on their controller and becomes player 2.
 
@@ -95,13 +112,14 @@ The game runs on one computer, and your friend joins through [Parsec](https://pa
 ## Player 2 isn't working?
 
 - The mGBA scripting window should say `p2_input: listening on 7777`. If not, load the script again.
-- The helper window should say `connected to 127.0.0.1:7777`. If it closes or says Python isn't found, reinstall Python with "Add python.exe to PATH" ticked.
+- The helper window should say `connected to 127.0.0.1:7777` (Windows) or `connected to mGBA` (Mac).
+- On Windows, if the helper closes or says Python isn't found, reinstall Python with "Add python.exe to PATH" ticked.
 - Did you press **B** at "How many players?"? Load your save again to get the question back.
 - RetroArch and phone emulators can only run 1 player.
 
 ## The full manual
 
-[MANUAL.md](MANUAL.md) (also in the zip as `README.md`) has the Mac steps, other ways to patch, the co-op rules, the
+[MANUAL.md](MANUAL.md) (also in the zip as `README.md`) has other ways to patch, the co-op rules, the
 difficulty table and where to find every side mode.
 
 Tested with two players on Windows with mGBA 0.10.5. Real GBA hardware and the link cable are untested.
