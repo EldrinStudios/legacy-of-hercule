@@ -115,7 +115,7 @@ Player 1's keys are mGBA's defaults. Change them in mGBA under **Tools > Setting
 
 ## Player 2 isn't working?
 
-- The mGBA scripting window should say `p2_input: listening on 7777`. If not, load the script again.
+- The mGBA scripting window should say `p2_input: listening on 7777`. If not, click the Scripting window, choose **File > Reset**, and load the script again.
 - The helper window should say `connected to 127.0.0.1:7777` (Windows) or `connected to mGBA` (Mac).
 - On Windows, if the helper closes or says Python isn't found, reinstall Python with "Add python.exe to PATH" ticked.
 - Did you press **B** at "How many players?"? Load your save again to get the question back.
