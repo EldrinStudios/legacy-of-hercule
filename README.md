@@ -5,6 +5,8 @@
 A free fan ROM hack of *Dragon Ball Z: The Legacy of Goku II* (Game Boy Advance, USA). It adds a second player,
 makes Hercule playable, and adds new chapters, bosses and side modes.
 
+**You need the USA version of the ROM.** The patch only works on *Dragon Ball Z: The Legacy of Goku II* (USA). European and other versions will not work. Bring your own copy; no ROM is included or linked.
+
 **[Download v1.0.1](../../releases/latest)** · [Install](#install-about-2-minutes) · [1 player](#1-player) · [2 players on Windows](#2-players-on-one-windows-pc) · [2 players on a Mac](#2-players-on-one-mac) · [Online](#2-players-online) · [Controls](#controls)
 
 **Download**: get `legacy-of-hercule-v1.0.1.zip` from the latest release. The zip holds
