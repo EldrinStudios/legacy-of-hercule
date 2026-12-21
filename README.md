@@ -7,9 +7,9 @@ makes Hercule playable, and adds new chapters, bosses and side modes.
 
 **You need the USA version of the ROM.** The patch only works on *Dragon Ball Z: The Legacy of Goku II* (USA). European and other versions will not work. Bring your own copy; no ROM is included or linked.
 
-**[Download v1.0.1](../../releases/latest)** · [Install](#install-about-2-minutes) · [1 player](#1-player) · [2 players on Windows](#2-players-on-one-windows-pc) · [2 players on a Mac](#2-players-on-one-mac) · [Online](#2-players-online) · [Controls](#controls)
+**[Download v1.0.2](../../releases/latest)** · [Install](#install-about-2-minutes) · [1 player](#1-player) · [2 players on Windows](#2-players-on-one-windows-pc) · [2 players on a Mac](#2-players-on-one-mac) · [Online](#2-players-online) · [Controls](#controls)
 
-**Download**: get `legacy-of-hercule-v1.0.1.zip` from the latest release. The zip holds
+**Download**: get `legacy-of-hercule-v1.0.2.zip` from the latest release. The zip holds
 the patch, the manual and player 2's helper files. It does not include the game: you need your own copy of the
 original game.
 
@@ -39,9 +39,9 @@ The full list is in [CHANGELOG.md](CHANGELOG.md).
 
 You need your own ROM of *Dragon Ball Z: The Legacy of Goku II*, **USA version**. We can't share it or say where to get it.
 
-1. Download `legacy-of-hercule-v1.0.1.zip` and unzip it.
+1. Download `legacy-of-hercule-v1.0.2.zip` and unzip it.
 2. Open [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser.
-3. **ROM file:** your original ROM. **Patch file:** `legacy-of-hercule-v1.0.1.bps` from the zip.
+3. **ROM file:** your original ROM. **Patch file:** `legacy-of-hercule-v1.0.2.bps` from the zip.
 4. Press **Apply patch** and save the new file as `legacy-of-hercule.gba`. Your browser may put it in Downloads as `... (patched).gba`; if so, rename it.
 5. Open that file in your emulator and start a **new game**. Saves from the original game don't work with the mod.
 
