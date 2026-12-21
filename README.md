@@ -5,7 +5,9 @@
 A free fan ROM hack of *Dragon Ball Z: The Legacy of Goku II* (Game Boy Advance, USA). It adds a second player,
 makes Hercule playable, and adds new chapters, bosses and side modes.
 
-**[Download v1.0](../../releases/latest)**: get `legacy-of-hercule-v1.0.zip` from the latest release. The zip holds
+**[Download v1.0](../../releases/latest)** · [Install](#install-about-2-minutes) · [1 player](#1-player) · [2 players](#2-players-on-one-windows-pc) · [Online](#2-players-online) · [Controls](#controls)
+
+**Download**: get `legacy-of-hercule-v1.0.zip` from the latest release. The zip holds
 the patch, the manual and player 2's helper files. It does not include the game: you need your own copy of the
 original game.
 
@@ -31,30 +33,78 @@ original game.
 
 The full list is in [CHANGELOG.md](CHANGELOG.md).
 
-## How to play
+## Install (about 2 minutes)
 
-1. **Patch.** Apply `legacy-of-hercule-v1.0.bps` to your ROM. The easiest way is
-   [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser. Flips works too, and so does
-   mGBA's or RetroArch's soft-patching. The patch only works on this file:
+You need your own ROM of *Dragon Ball Z: The Legacy of Goku II*, **USA version**. We can't share it or say where to get it.
 
-   | | |
-   |---|---|
-   | game | Dragon Ball Z - The Legacy of Goku II (USA) |
-   | size | 8,388,608 bytes |
-   | CRC32 | `204142e1` |
-   | SHA-1 | `18e0715dec419f3501c301511530d2edcd590f8b` |
+1. Download `legacy-of-hercule-v1.0.zip` and unzip it.
+2. Open [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser.
+3. **ROM file:** your original ROM. **Patch file:** `legacy-of-hercule-v1.0.bps` from the zip.
+4. Press **Apply patch** and save the new file as `legacy-of-hercule.gba`.
+5. Open that file in your emulator and start a **new game**. Saves from the original game don't work with the mod.
 
-2. **One player:** open the patched game in any GBA emulator. Start a new game; old Legacy of Goku II saves do not
-   work with the mod.
-3. **Two players:** use [mGBA](https://mgba.io) 0.10 or newer on a computer. Player 2's controller reaches the game
-   through a small mGBA script and a helper program, both in the zip. To play with a friend somewhere else, one of
-   you hosts and the other joins through [Parsec](https://parsec.app).
+If the patcher says the ROM doesn't match, it's a different version. The right one has SHA-1 `18e0715dec419f3501c301511530d2edcd590f8b` (CRC32 `204142e1`).
 
-Step-by-step setup, the controls and the co-op rules are in the manual, [MANUAL.md](MANUAL.md), which is also in the
-zip as `README.md`.
+## 1 player
 
-Two players on Windows is how the game was played and tested. The Mac helper is new and has not been played through
-yet. RetroArch and phone emulators run one player only.
+Open the patched game in any GBA emulator: mGBA, RetroArch, a phone emulator. When the game asks **"How many players?"**, press **A** for 1 Player. That's all.
+
+## 2 players on one Windows PC
+
+You need [mGBA](https://mgba.io) 0.10 or newer and [Python 3](https://www.python.org/downloads/). Tick **"Add python.exe to PATH"** when you install Python.
+
+1. Open the patched game in mGBA.
+2. In mGBA, open **Tools > Scripting...**, then **File > Load script**, and pick `p2_input.lua` from the zip's `two-player` folder.
+3. Double-click `Player2-Windows.bat` in the same folder. Leave its window open while you play.
+4. Player 2 presses any button on an Xbox-style controller, or uses the keyboard keys below.
+5. In the game, answer **"How many players?"** with **B** for 2 Players. It asks every time you start or load a game.
+
+Player 1 plays with mGBA's own keys, or the controller picked in mGBA under **Settings > Controllers**.
+
+**On a Mac:** the zip has a Mac helper too (`Player2-Mac.command`). It's new and hasn't been played through yet. The manual has the steps.
+
+## 2 players online
+
+The game runs on one computer, and your friend joins through [Parsec](https://parsec.app) (free).
+
+1. The host sets up 2 players as above.
+2. The friend connects to the host in Parsec, and the host allows their gamepad.
+3. The friend presses a button on their controller and becomes player 2.
+
+## Controls
+
+| GBA button | What it does | Player 1 (mGBA's default keys) | Player 2 keyboard | Player 2 controller (Xbox) |
+|---|---|---|---|---|
+| D-pad | move; tap a direction twice to dash | arrow keys | I J K L | d-pad or left stick |
+| A | punch, talk, confirm | X | O | B or Y |
+| B | use the selected ability | Z | U | A or X |
+| L | choose the next ability | A | [ | LB |
+| R | same as the original game | S | ] | RB |
+| Start | status, items, journal | Enter | M | Start |
+| Select | player 2: switch character | Backspace | N | Back / View |
+
+## Tips
+
+- **Where to go next:** press Start and open the Journal. A star on the world map marks the place.
+- **Partner down?** Stand next to them and hold **A** for 3 seconds. You have 60 seconds.
+- **World Tournament:** fly to Papaya Island, south-west of West City. It's open as soon as you can fly.
+- **Super Saiyan Hercule:** he learns it after the Cell Games. Press **L** until it's selected, then **B**.
+- **Difficulty** is chosen once, at the start of a new game.
+- **Save often.** The Cell Games are fight after fight with no save pad in between.
+
+## Player 2 isn't working?
+
+- The mGBA scripting window should say `p2_input: listening on 7777`. If not, load the script again.
+- The helper window should say `connected to 127.0.0.1:7777`. If it closes or says Python isn't found, reinstall Python with "Add python.exe to PATH" ticked.
+- Did you press **B** at "How many players?"? Load your save again to get the question back.
+- RetroArch and phone emulators can only run 1 player.
+
+## The full manual
+
+[MANUAL.md](MANUAL.md) (also in the zip as `README.md`) has the Mac steps, other ways to patch, the co-op rules, the
+difficulty table and where to find every side mode.
+
+Tested with two players on Windows with mGBA 0.10.5. Real GBA hardware and the link cable are untested.
 
 ## Problems
 
