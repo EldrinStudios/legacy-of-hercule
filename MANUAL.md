@@ -1,4 +1,4 @@
-# The Legacy of Hercule (v1.0.4)
+# The Legacy of Hercule (v1.0.5)
 
 A free fan mod of *Dragon Ball Z: The Legacy of Goku II* for the Game Boy Advance. It adds a second player,
 makes Hercule playable, and adds new chapters, bosses and side modes.
@@ -7,7 +7,7 @@ This zip holds a patch, not a game. You need your own copy of the original game 
 
 In the zip:
 
-- `legacy-of-hercule-v1.0.4.bps`: the patch
+- `legacy-of-hercule-v1.0.5.bps`: the patch
 - `README.md`: this manual; `CHANGELOG.md`: what changed; `CHECKSUMS.txt`: the checksums of the original game, the
   patch and the patched game
 - `two-player/`: player 2's files: `p2_input.lua` (the mGBA script), `p2_keys.py` and `Player2-Windows.bat` (Windows),
@@ -347,6 +347,8 @@ you played alone or with two players.
 
 - Art imported from *Dragon Ball Z: Buu's Fury* (Webfoot Technologies / Atari): the tournament's Buu's Fury fighters,
   old Hercule, Broly, the Saiyan ship, Papaya Island's maps and more.
+- Super Android 13 is the one cut from *Buu's Fury*, found in its prototype: ripped by Jenova, sheet by TheRedHeadHenry
+  (The Spriters Resource).
 - Some dialogue portraits are digitized from stills of the anime.
 - Some animation frames were drawn with PixelLab.
 - Thanks to the tools players use with it: mGBA, Rom Patcher JS (Marc Robledo), Flips, Parsec, pygame and pynput.
