@@ -1,5 +1,38 @@
 # Changelog
 
+## v1.0.6 (2026-12-22)
+
+Android 16's chapter, reworked: a new boss in Gero's bunker, Bulma's Dragon Radar at the end, and a lower barrier on
+the Dragon Ball hunt. Your save from a save pad carries over, including one made inside 16's chapter. **Emulator
+savestates (quick saves) from an older version do not:** save at a save pad in the old version first, then update.
+Give the new ROM the same file name as the old one, so the emulator finds your save.
+
+- During the ten days before the Cell Games: if you watched Cell's TV announcement before talking to Bulma in Dr.
+  Briefs' workshop, Android 16's chapter could start before Bulma's talk. Talking to her then brought Goku in and
+  sent you to Kami's Lookout in the middle of the chapter. Android 16's chapter now starts after Bulma's talk,
+  whichever order you do the two in.
+- Android 16 now joins at the level of your strongest fighter, with his own boost on top. Before, he copied
+  Krillin's level, which stays low unless you play Krillin, so 16 could be weaker than the enemies of his chapter.
+  A save made inside his chapter gets the stronger 16 when you load it.
+- Android 16's chapter no longer has the two generator scenes at the waterfalls. When you land in the
+  Northern Mountains, 16 tells you where Gero's computer is and which way to go.
+- At the sealed cave in Android 16's chapter, 16 now walks up to the rocks and blasts them, and the rocks are
+  gone afterwards (they stayed on screen before, though you could walk through them).
+- Gero's bunker in Android 16's chapter has a new boss: Android 13 is there in place of the two Android 19s. He is
+  much stronger than before and calls in three rounds of four robots during the fight. You can fight the robots or
+  ignore them. When he is beaten he knocks you down with a big blast and escapes.
+- At the end of Android 16's chapter, Bulma gives you the Dragon Radar and tells you to find the seven Dragon Balls
+  and bring them to Dende on Kami's Lookout.
+- Fixed: a piece of a text box showed at the right edge of the screen while Android 16 watched the birds.
+- Android 16's Rocket Punch now shows him from behind when he fires it north. Before, he faced the camera.
+- The barrier on the way to the Dragon Ball in the Snowy Highlands now lets anyone through at level 25. It
+  needed Goku at level 40 before.
+- Krillin also catches up to your strongest fighter's level when Android 16's chapter starts. He was usually
+  still at level 1, and you play him in that chapter with two players and after it.
+- When Goku joins on Kami's Lookout, he now says that Dr. Briefs wants you in his workshop at Capsule Corporation.
+- While Android 16's chapter runs, the world map shows one story star (Dr. Gero's lab). West City's star comes
+  back after the chapter, for Bulma's Dragon Radar.
+
 ## v1.0.5 (2026-12-21)
 
 A new look for a boss, from players' comments. Your save from a save pad carries over. **Emulator savestates (quick
